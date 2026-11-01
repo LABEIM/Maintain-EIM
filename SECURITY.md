@@ -11,8 +11,6 @@ We actively provide security updates, dependency patches, and vulnerability fixe
 | Version / Branch | Supported | Notes |
 | :--- | :---: | :--- |
 | `main` | :white_check_mark: | Actively monitored and deployed to production Cloudflare Pages |
-| PR Previews / Preview Branches | :white_check_mark: | Validated via CI/CD pipelines before merging |
-| Legacy / Deprecated Branches | :x: | Not maintained; upgrade to `main` immediately |
 
 ---
 
