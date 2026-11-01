@@ -5,7 +5,7 @@
     <!-- Canonical Homepage -->
     <url>
         <loc>https://[YOUR_DOMAIN]/</loc>
-        <lastmod>[YYYY-MM-DD]</lastmod>
+        <lastmod>[LASTMOD_DATE]</lastmod>
         <changefreq>daily</changefreq>
         <priority>1.0</priority>
         <xhtml:link rel="alternate" hreflang="en" href="https://[YOUR_DOMAIN]/?lang=en" />
@@ -17,7 +17,7 @@
     <!--
     <url>
         <loc>https://[YOUR_DOMAIN]/about</loc>
-        <lastmod>[YYYY-MM-DD]</lastmod>
+        <lastmod>[LASTMOD_DATE]</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>

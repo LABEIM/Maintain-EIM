@@ -4,13 +4,13 @@
 > ```bash
 > cp templates/CONTRIBUTING.template.md CONTRIBUTING.md
 > ```
-> Replace the bracketed placeholders (e.g. `[PROJECT_NAME]`, `[REPOSITORY-NAME]`, `[MAIN_BRANCH]`, `[INSTALL_COMMAND]`, `[CONTACT_EMAIL]`) with your project's specific details.
+> Replace the bracketed placeholders (e.g. `[PROJECT_NAME]`, `[REPOSITORY_NAME]`, `[MAIN_BRANCH]`, `[INSTALL_COMMAND]`, `[CONTACT_EMAIL]`) with your project's specific details, then delete this block.
 
 ---
 
 # Contributing Guidelines
 
-Thank you for your interest in contributing to **[PROJECT_NAME]**, a project under the **[ORGANIZATION_NAME / Enterprise Infrastructure Management (EIM) Research Laboratory]**, Telkom University.
+Thank you for your interest in contributing to **[PROJECT_NAME]**, a project under the **[ORGANIZATION_NAME]**, Telkom University.
 
 We welcome contributions from researchers, software engineers, students, and open-source enthusiasts. This document provides clear guidelines to ensure a collaborative, transparent, and efficient workflow.
 
@@ -62,7 +62,7 @@ This project is open-source under the [MIT License](LICENSE). By contributing to
 <!-- ========================================================================= -->
 <!-- OPTION B: For Proprietary / Lab Internal Projects (All Rights Reserved)     -->
 <!-- ========================================================================= -->
-This repository and its assets are proprietary and licensed under [All Rights Reserved](LICENSE) by **[ORGANIZATION_NAME / Enterprise Infrastructure Management (EIM) Research Laboratory]**, Telkom University.
+This repository and its assets are proprietary and licensed under [All Rights Reserved](LICENSE) by **[ORGANIZATION_NAME]**, Telkom University.
 
 We welcome contributions from external collaborators, researchers, and students under the following terms:
 1. **Grant of Rights & Assignment:** By submitting a Pull Request, issue, patch, or code snippet, you agree that your contribution is provided to the laboratory, and you grant the laboratory all necessary rights, title, and interest to use, modify, integrate, and distribute the contributed work under the repository's proprietary terms.
@@ -76,7 +76,7 @@ We welcome contributions from external collaborators, researchers, and students 
 ### Reporting Issues & Bugs
 
 If you discover an issue, defect, or unexpected behavior:
-1. Check the [Issue Tracker](https://github.com/LABEIM/[REPOSITORY-NAME]/issues) to ensure the bug hasn't already been reported.
+1. Check the [Issue Tracker](https://github.com/LABEIM/[REPOSITORY_NAME]/issues) to ensure the bug hasn't already been reported.
 2. If unresolved, create a new issue using a concise, descriptive title.
 3. Provide essential details:
    - **Description**: A clear summary of the unexpected behavior.
@@ -110,32 +110,32 @@ Whether you are fixing a bug or adding a new feature, follow the git workflow de
 
 Ensure you have the required runtimes and tools installed on your development machine:
 - **Git** (latest stable)
-- **Runtime / Package Manager**: `[e.g. Node.js >= 20.x, pnpm / npm / bun / Python >= 3.11 / Go >= 1.22]`
+- **Runtime / Package Manager**: e.g. Node.js >= 20.x with `npm` / `pnpm` / `bun`, Python >= 3.11, or Go >= 1.22.
 - **Editor**: VS Code, Cursor, or your preferred IDE
 
 ### Installation & Development Server
 
 1. **Fork and clone the repository:**
    ```bash
-   git clone https://github.com/LABEIM/[REPOSITORY-NAME].git
-   cd [REPOSITORY-NAME]
+   git clone https://github.com/LABEIM/[REPOSITORY_NAME].git
+   cd [REPOSITORY_NAME]
    ```
 
 2. **Install dependencies:**
    ```bash
-   [INSTALL_COMMAND / e.g. npm install]
+   [INSTALL_COMMAND]
    ```
 
 3. **Start the local development server:**
    ```bash
-   [DEV_SERVER_COMMAND / e.g. npm run dev]
+   [DEV_SERVER_COMMAND]
    ```
 
 4. **Verify baseline build and tests:**
    ```bash
-   [LINT_COMMAND / e.g. npm run lint]
-   [TEST_COMMAND / e.g. npm test]
-   [BUILD_COMMAND / e.g. npm run build]
+   [LINT_COMMAND]
+   [TEST_COMMAND]
+   [BUILD_COMMAND]
    ```
 
 ---
@@ -144,7 +144,7 @@ Ensure you have the required runtimes and tools installed on your development ma
 
 ### Branch Naming Standard
 
-Always create a new feature or fix branch from `[MAIN_BRANCH / main]`. Do not commit directly to `[MAIN_BRANCH]`.
+Always create a new feature or fix branch from `[MAIN_BRANCH]`. Do not commit directly to `[MAIN_BRANCH]`.
 
 ```text
 feat/add-sensor-telemetry-endpoint
@@ -240,7 +240,7 @@ Once your PR is opened:
 If you discover a security vulnerability or sensitive exploit:
 - **Do not open a public GitHub issue, discussion, or PR.**
 - Review our [Security Policy](SECURITY.md) for full reporting procedures and response guidelines.
-- Report the vulnerability privately via email to: [`[CONTACT_EMAIL / lab@eimlab.org]`](mailto:[CONTACT_EMAIL]).
+- Report the vulnerability privately via email to: [`lab@eimlab.org`](mailto:[CONTACT_EMAIL]).
 - Include full technical details and steps to reproduce. We will coordinate a patched release promptly.
 
 ---
@@ -248,7 +248,7 @@ If you discover a security vulnerability or sensitive exploit:
 ## Community & Contact
 
 Have questions, ideas, or feedback?
-- **Issue Tracker:** [https://github.com/LABEIM/[REPOSITORY-NAME]/issues](https://github.com/LABEIM/[REPOSITORY-NAME]/issues)
-- **Lab Email:** [[CONTACT_EMAIL / lab@eimlab.org]](mailto:[CONTACT_EMAIL])
+- **Issue Tracker:** [https://github.com/LABEIM/[REPOSITORY_NAME]/issues](https://github.com/LABEIM/[REPOSITORY_NAME]/issues)
+- **Lab Email:** [lab@eimlab.org](mailto:[CONTACT_EMAIL])
 - **Lab Portal:** [https://eimlab.org](https://eimlab.org)
 - **Organization:** Enterprise Infrastructure Management (EIM) Research Laboratory, Telkom University

@@ -91,7 +91,9 @@ When introducing new UI strings or improving translation accuracy:
 
 Templates in `templates/` serve as the foundation for new EIM Lab repositories:
 - Keep templates clean, modular, and easy to configure.
-- Ensure all placeholders are consistently formatted in brackets (e.g. `[PROJECT_NAME]`, `[CONTACT_EMAIL]`).
+- Write every placeholder as `[UPPER_SNAKE_CASE]` with no example text inside the brackets, so one search-and-replace finishes the file. `[REPOSITORY_NAME]` is correct; `[Repository Name]`, `[REPOSITORY-NAME]`, and `[REPOSITORY_NAME / example]` are not.
+- Add every new placeholder to the **Placeholder Reference** table in [`templates/README.md`](templates/README.md#placeholder-reference) in the same change.
+- Verify no leftovers before finishing with `grep -rnE '\[[A-Z][A-Z0-9]*(_[A-Z0-9]+)+\]' templates`.
 - Update `templates/README.md` whenever adding or modifying starter templates.
 
 ---

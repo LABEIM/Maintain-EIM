@@ -12,7 +12,7 @@
 
 ## Our Pledge
 
-We as members, contributors, and leaders of **[PROJECT_NAME]** (under **[ORGANIZATION_NAME / Enterprise Infrastructure Management (EIM) Research Laboratory]**) pledge to make participation in our community and project a harassment-free experience for everyone, regardless of age, body size, visible or invisible disability, ethnicity, sex characteristics, gender identity and expression, level of experience, education, socio-economic status, nationality, personal appearance, race, caste, color, religion, or sexual identity and orientation.
+We as members, contributors, and leaders of **[PROJECT_NAME]** (under **[ORGANIZATION_NAME]**) pledge to make participation in our community and project a harassment-free experience for everyone, regardless of age, body size, visible or invisible disability, ethnicity, sex characteristics, gender identity and expression, level of experience, education, socio-economic status, nationality, personal appearance, race, caste, color, religion, or sexual identity and orientation.
 
 We pledge to act and interact in ways that contribute to an open, welcoming, diverse, inclusive, and healthy community.
 
@@ -60,9 +60,9 @@ This Code of Conduct applies within all community spaces associated with **[PROJ
 
 Instances of abusive, harassing, or otherwise unacceptable behavior may be reported to the project leadership team:
 
-- **Primary Contact Email:** [[CONTACT_EMAIL]](mailto:[CONTACT_EMAIL])
+- **Primary Contact Email:** [lab@eimlab.org](mailto:[CONTACT_EMAIL])
 - **Laboratory Administration:** [contact@eimlab.org](mailto:contact@eimlab.org)
-- **Organization Website:** [[ORGANIZATION_WEBSITE / https://eimlab.org]](https://eimlab.org)
+- **Organization Website:** [eimlab.org](https://[ORGANIZATION_WEBSITE])
 
 All complaints will be reviewed and investigated promptly and fairly. All community leaders are obligated to respect the privacy and security of the reporter of any incident.
 

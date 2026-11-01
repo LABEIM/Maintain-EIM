@@ -3,7 +3,7 @@
 <!-- 
 ================================================================================
 INSTRUCTIONS FOR NEW PROJECTS:
-1. Replace all placeholders in brackets (e.g. [PROJECT_NAME], [BUILD_COMMAND], [FRAMEWORK])
+1. Replace every placeholder token (e.g. [PROJECT_NAME], [BUILD_COMMAND], [TYPES_FILE])
    with the specific configuration of your repository.
 2. Adjust or remove any sections, rules, or tech stack items that do not apply.
 3. Keep this file maintained as an active source of truth for AI agents and developers.
@@ -138,5 +138,5 @@ Before ending a session, the agent must perform these tasks:
 2. **Test Isolation**: Local development environments must run on isolated local ports without conflicting with existing services.
 
 ### 4.3 Containerization & Ports (If Applicable)
-- **Dev Server**: Standard local host port `http://localhost:[PORT]` (e.g. `http://localhost:3000` or `http://localhost:4321`).
+- **Dev Server**: Standard local host port `http://localhost:[DEV_SERVER_PORT]` (e.g. `http://localhost:3000` or `http://localhost:4321`).
 - **Production / Deployment Target**: [e.g. Cloudflare Pages / Docker Container / Vercel].
