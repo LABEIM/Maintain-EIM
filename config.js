@@ -317,52 +317,6 @@ const CONFIG = {
                 ]
             }
         },
-
-        "link": {
-            meta: {
-                title: {
-                    en: "EIM Lab — Links | Coming Soon",
-                    id: "EIM Lab — Portal Link | Segera Hadir"
-                },
-                description: {
-                    en: "Enterprise Infrastructure Management Research Laboratory — Official Links Coming Soon.",
-                    id: "Laboratorium Riset Enterprise Infrastructure Management — Portal Link Segera Hadir."
-                }
-            },
-            content: {
-                headline: {
-                    en: "Official Links is coming soon",
-                    id: "Portal Link Segera Hadir"
-                },
-                description: {
-                    en: "Official Links for Enterprise Infrastructure Management Research Laboratory.",
-                    id: "Portal Link untuk Laboratorium Riset Enterprise Infrastructure Management."
-                },
-                countdown: {
-                    enabled: false
-                },
-                cta: {
-                    enabled: false
-                }
-            },
-            headerLinks: {
-                enabled: true,
-                items: [
-                    {
-                        enabled: true,
-                        label: "GitHub",
-                        ariaLabel: {
-                            en: "LINK-EIM GitHub Repository",
-                            id: "Repositori GitHub LINK-EIM"
-                        },
-                        href: "https://github.com/LABEIM/LINK-EIM",
-                        icon: "fa-brands fa-github",
-                        external: true
-                    }
-                ]
-            }
-        },
-
         "kuliahumum": {
             meta: {
                 title: {
